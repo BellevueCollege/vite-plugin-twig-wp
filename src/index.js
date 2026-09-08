@@ -245,15 +245,11 @@ const plugin = (options = {}) => {
         }
         const output = `
         import Twig, { twig } from 'twig';
-        import DrupalAttribute from 'drupal-attribute';
-        import { addDrupalExtensions } from 'drupal-twig-extensions/twig';
         ${frameworkInclude}
 
         ${embed}
 
         ${functions}
-
-        addDrupalExtensions(Twig);
 
         // Disable caching.
         Twig.cache(false);
@@ -271,7 +267,6 @@ const plugin = (options = {}) => {
               defaultAttributes = Object.entries(defaultAttributes);
             }
             return frameworkTransform(component.render({
-              attributes: new DrupalAttribute(defaultAttributes),
               ...${JSON.stringify(options.globalContext)},
               ...context
             }));
