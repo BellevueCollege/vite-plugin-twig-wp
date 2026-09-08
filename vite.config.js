@@ -17,7 +17,7 @@ export default defineConfig({
         ),
         selfImport: resolve(__dirname, "tests/fixtures/self-import.twig"),
       },
-      name: "vite-plugin-twig-drupal",
+      name: "vite-plugin-twig-wp",
       formats: ["es"],
       fileName: (_, entry) => `${entry}.js`,
     },

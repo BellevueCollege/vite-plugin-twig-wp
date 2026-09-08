@@ -140,7 +140,7 @@ const errorHandler =
 const plugin = (options = {}) => {
   options = { ...defaultOptions, ...options }
   return {
-    name: "vite-plugin-twig-drupal",
+    name: "vite-plugin-twig-wp",
     config: ({ root }) => {
       if (!options.root) {
         options.root = root
