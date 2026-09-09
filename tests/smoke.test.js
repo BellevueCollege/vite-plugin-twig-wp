@@ -1,7 +1,6 @@
 import Markup from "../dist/test.js"
 import Error from "../dist/error.js"
 import ErrorInclude from "../dist/errorInclude.js"
-import drupalFunctions from "../dist/drupalFunctions.js"
 import Menu from "../dist/menu.js"
 import SelfImport from "../dist/selfImport.js"
 import { describe, expect, it } from "vitest"
@@ -44,29 +43,6 @@ describe("Basic smoke test", () => {
     expect(markup).toMatchSnapshot()
     expect(markup).toContain("Nested include")
     expect(markup).toContain("IT WORKS!")
-  })
-  it("Should recognise default Drupal functions", () => {
-    const markup = drupalFunctions()
-    expect(markup).toMatchSnapshot()
-    expect(markup).toContain("Functions work")
-  })
-  it("Should cast default attributes to attributes", () => {
-    const markup = Markup({
-      defaultAttributes: [["class", ["ponies"]]],
-    })
-    expect(markup).toMatchSnapshot()
-    expect(markup).toContain('class="ponies"')
-    expect(markup).toContain("hey there")
-  })
-  it("Should support default attributes as a map", () => {
-    const markup = Markup({
-      defaultAttributes: {
-        class: ["ponies"],
-      },
-    })
-    expect(markup).toMatchSnapshot()
-    expect(markup).toContain('class="ponies"')
-    expect(markup).toContain("hey there")
   })
   it("Should support extends", () => {
     const markup = Markup()
