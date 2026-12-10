@@ -1,6 +1,13 @@
 <div align="center">
-<h1>Vite Plugin Twig Drupal</h1>
+<h1>Vite Plugin Twig WP</h1>
 
+## What is this?
+
+This is a fork of the [Vite Plugin Twig Drupal](https://github.com/larowlan/vite-plugin-twig-drupal) plugin. It is a Vite plugin that handles transforming twig files into a Javascript function that can be used with Storybook. 
+
+This is a fork of the plugin to remove extra Drupal specific features and fix lagging dependencies.
+
+## Original README
   <img
     height="143"
     width="200"
@@ -17,7 +24,7 @@
 <hr />
 
 <!-- prettier-ignore-start -->
-[![Build status](https://github.com/larowlan/vite-plugin-twigdrupal/actions/workflows/node.js.yml/badge.svg)](https://github.com/larowlan/vite-plugin-twig-drupal/actions/workflows/node.js.yml)
+[![Build status](https://github.com/larowlan/vite-plugin-twigdrupal/actions/workflows/node.js.yml/badge.svg)](https://github.com/BellevueCollege/vite-plugin-twig-wp/actions/workflows/node.js.yml)
 [![version][version-badge]][package] [![downloads][downloads-badge]][npmtrends]
 [![MIT License][license-badge]][license]
 [![PRs Welcome][prs-badge]][prs] 
@@ -71,14 +78,14 @@ This module is distributed via [npm][npm] which is bundled with [node][node] and
 should be installed as one of your project's `devDependencies`:
 
 ```
-npm install --save-dev vite-plugin-twig-drupal
+npm install --save-dev vite-plugin-twig-wp
 ```
 
 You then need to configure your vite.config.js.
 
 ```javascript
 import { defineConfig } from "vite"
-import twig from 'vite-plugin-twig-drupal';
+import twig from 'vite-plugin-twig-wp';
 import { join } from "node:path"
 
 export default defineConfig({
@@ -220,22 +227,22 @@ instead of filing an issue on GitHub.
 
 [npm]: https://www.npmjs.com/
 [node]: https://nodejs.org
-[version-badge]: https://img.shields.io/npm/v/vite-plugin-twig-drupal.svg?style=flat-square
-[package]: https://www.npmjs.com/package/vite-plugin-twig-drupal
-[downloads-badge]: https://img.shields.io/npm/dm/vite-plugin-twig-drupal.svg?style=flat-square
-[npmtrends]: http://www.npmtrends.com/vite-plugin-twig-drupal
-[license-badge]: https://img.shields.io/npm/l/vite-plugin-twig-drupal.svg?style=flat-square
-[license]: https://github.com/larowlan/vite-plugin-twig-drupal/blob/master/LICENSE
+[version-badge]: https://img.shields.io/npm/v/vite-plugin-twig-wp.svg?style=flat-square
+[package]: https://www.npmjs.com/package/vite-plugin-twig-wp
+[downloads-badge]: https://img.shields.io/npm/dm/vite-plugin-twig-wp.svg?style=flat-square
+[npmtrends]: http://www.npmtrends.com/vite-plugin-twig-wp
+[license-badge]: https://img.shields.io/npm/l/vite-plugin-twig-wp.svg?style=flat-square
+[license]: https://github.com/BellevueCollege/vite-plugin-twig-wp/blob/master/LICENSE
 [prs-badge]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square
 [prs]: http://makeapullrequest.com
-[github-watch-badge]: https://img.shields.io/github/watchers/larowlan/vite-plugin-twig-drupal.svg?style=social
-[github-watch]: https://github.com/larowlan/vite-plugin-twig-drupal/watchers
-[github-star-badge]: https://img.shields.io/github/stars/larowlan/vite-plugin-twig-drupal.svg?style=social
-[github-star]: https://github.com/larowlan/vite-plugin-twig-drupal/stargazers
-[twitter]: https://twitter.com/intent/tweet?text=Check%20out%20vite-plugin-twig-drupal%20by%20%40larowlan%20https%3A%2F%2Fgithub.com%2Flarowlan%2Fvite-plugin-twig-drupal%20%F0%9F%91%8D
-[twitter-badge]: https://img.shields.io/twitter/url/https/github.com/larowlan/vite-plugin-twig-drupal.svg?style=social
-[bugs]: https://github.com/larowlan/vite-plugin-twig-drupal/issues?q=is%3Aissue+is%3Aopen+label%3Abug+sort%3Acreated-desc
-[requests]: https://github.com/larowlan/vite-plugin-twig-drupal/issues?q=is%3Aissue+sort%3Areactions-%2B1-desc+label%3Aenhancement+is%3Aopen
-[good-first-issue]: https://github.com/larowlan/vite-plugin-twig-drupal/issues?utf8=✓&q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc+label%3A"good+first+issue"+
+[github-watch-badge]: https://img.shields.io/github/watchers/BellevueCollege/vite-plugin-twig-wp.svg?style=social
+[github-watch]: https://github.com/BellevueCollege/vite-plugin-twig-wp/watchers
+[github-star-badge]: https://img.shields.io/github/stars/BellevueCollege/vite-plugin-twig-wp.svg?style=social
+[github-star]: https://github.com/BellevueCollege/vite-plugin-twig-wp/stargazers
+[twitter]: https://twitter.com/intent/tweet?text=Check%20out%20vite-plugin-twig-wp%20by%20%40larowlan%20https%3A%2F%2Fgithub.com%2Flarowlan%2Fvite-plugin-twig-wp%20%F0%9F%91%8D
+[twitter-badge]: https://img.shields.io/twitter/url/https/github.com/BellevueCollege/vite-plugin-twig-wp.svg?style=social
+[bugs]: https://github.com/BellevueCollege/vite-plugin-twig-wp/issues?q=is%3Aissue+is%3Aopen+label%3Abug+sort%3Acreated-desc
+[requests]: https://github.com/BellevueCollege/vite-plugin-twig-wp/issues?q=is%3Aissue+sort%3Areactions-%2B1-desc+label%3Aenhancement+is%3Aopen
+[good-first-issue]: https://github.com/BellevueCollege/vite-plugin-twig-wp/issues?utf8=✓&q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc+label%3A"good+first+issue"+
 
 <!-- prettier-ignore-end -->

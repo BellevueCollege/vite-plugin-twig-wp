@@ -1,15 +1,14 @@
 {
-  "name": "vite-plugin-twig-drupal",
-  "version": "1.0.0",
+  "name": "vite-plugin-twig-wp",
+  "version": "2.0.0",
   "description": "Provides a ⚡️ Vite plugin to transform 🌱 Twig into HTML with a 💧 Drupal flavour",
   "keywords": [
     "Vite",
     "Vite plugin",
     "Twig",
     "Storybook",
-    "Drupal"
+    "WordPress"
   ],
-  "author": "larowlan <23667-larowlan@users.noreply.drupalcode.org>",
   "license": "GPL-2.0-or-later",
   "main": "./src/index.js",
   "type": "module",
@@ -22,19 +21,17 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/larowlan/vite-plugin-twig-drupal.git"
+    "url": "https://github.com/BellevueCollege/vite-plugin-twig-wp.git"
   },
   "dependencies": {
-    "drupal-attribute": "^1.0.2",
-    "drupal-twig-extensions": "^1.0.0-beta.5",
-    "twig": "^1.16.0 || ^2 || ^3"
+    "twig": "^3"
   },
   "peerDependencies": {
     "vite": "^4.4.11 || ^5 || ^6 || ^7 || ^8"
   },
   "devDependencies": {
     "prettier": "^3.0.3",
-    "vite": "^4.4.11 || ^ 5",
-    "vitest": "^0.34.6"
+    "vite": "^8.2.2",
+    "vitest": "^4.1.11"
   }
 }

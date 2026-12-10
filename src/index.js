@@ -140,7 +140,7 @@ const errorHandler =
 const plugin = (options = {}) => {
   options = { ...defaultOptions, ...options }
   return {
-    name: "vite-plugin-twig-drupal",
+    name: "vite-plugin-twig-wp",
     config: ({ root }) => {
       if (!options.root) {
         options.root = root
@@ -245,15 +245,11 @@ const plugin = (options = {}) => {
         }
         const output = `
         import Twig, { twig } from 'twig';
-        import DrupalAttribute from 'drupal-attribute';
-        import { addDrupalExtensions } from 'drupal-twig-extensions/twig';
         ${frameworkInclude}
 
         ${embed}
 
         ${functions}
-
-        addDrupalExtensions(Twig);
 
         // Disable caching.
         Twig.cache(false);
@@ -265,13 +261,7 @@ const plugin = (options = {}) => {
           const component = ${code}
           ${includes ? `component.options.allowInlineIncludes = true;` : ""}
           try {
-            let defaultAttributes = context.defaultAttributes ? context.defaultAttributes : [];
-            if (!Array.isArray(defaultAttributes)) {
-              // We were passed a map, turn it into an array.
-              defaultAttributes = Object.entries(defaultAttributes);
-            }
             return frameworkTransform(component.render({
-              attributes: new DrupalAttribute(defaultAttributes),
               ...${JSON.stringify(options.globalContext)},
               ...context
             }));

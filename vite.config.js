@@ -11,13 +11,9 @@ export default defineConfig({
         error: resolve(__dirname, "tests/fixtures/error.twig"),
         menu: resolve(__dirname, "tests/fixtures/menu.twig"),
         errorInclude: resolve(__dirname, "tests/fixtures/error-include.twig"),
-        drupalFunctions: resolve(
-          __dirname,
-          "tests/fixtures/drupal-functions.twig"
-        ),
         selfImport: resolve(__dirname, "tests/fixtures/self-import.twig"),
       },
-      name: "vite-plugin-twig-drupal",
+      name: "vite-plugin-twig-wp",
       formats: ["es"],
       fileName: (_, entry) => `${entry}.js`,
     },
